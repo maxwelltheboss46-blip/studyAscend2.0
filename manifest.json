@@ -1,0 +1,19 @@
+
+{
+  "name": "Varsity Leveling: Hunter Academy",
+  "short_name": "VarsityLevel",
+  "description": "The ultimate academic RPG progression system.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#00F0FF",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2582/2582634.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
